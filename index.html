@@ -1,27 +1,29 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Xinyu0214's notes on networking and distributed computing.">
-  <title>Xinyu0214 • Computing notes</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="main.js" defer></script>
-</head>
-<body>
-  <header><a class="name" href="#top">Xinyu0214</a><nav aria-label="Main navigation"><a href="#notes">Lab notes</a><a href="https://github.com/Xinyu0214">GitHub ↗</a></nav></header>
-  <main id="top">
-    <section class="intro"><p class="field">Networking &amp; distributed computing</p>
-      <h1>Inside the<br><em>packet stream.</em></h1>
-      <p class="lead">I’m Xinyu0214. I use small experiments to study what happens between a program sending data and another program receiving it.</p>
-    </section>
-    <section class="panel" aria-labelledby="trace-heading"><div class="panelhead"><h2 id="trace-heading">A frame in four pieces</h2><button id="play" type="button">Replay <span aria-hidden="true">↺</span></button></div>
-      <div class="route" id="route" aria-hidden="true"><span>Sender</span><div class="rail"><i></i><i></i><i></i><i></i></div><span>Receiver</span></div>
-      <p>Each dot represents part of a video frame. The receiver joins all four parts before decoding the image.</p></section>
-    <section id="notes" class="notes"><h2>Lab notes</h2>
-      <article><h3>Streaming a frame</h3><p>TCP gives the application a stream of bytes. A length header tells the receiver where one JPEG ends and the next begins.</p></article>
-      <article><h3>Counting across files</h3><p>A mapper emits one pair per word. Grouping equal keys lets a reducer add every occurrence, even when the same word appears in different files.</p></article>
-    </section></main>
-  <footer><span>Xinyu0214</span><a href="#top">Back to top ↑</a></footer>
-</body>
-</html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xinyu Sun — Data Science &amp; Big Data Technology</title>
+<link rel="stylesheet" href="style.css"><script defer src="main.js"></script>
+<body id="home">
+<header><a href="#home" class="brand">Xinyu Sun</a><nav><a href="#work">Research</a><a href="#paper">Publication</a><a href="https://github.com/Xinyu0214">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<canvas aria-hidden="true"></canvas>
+<div><small>SUZHOU, CHINA &nbsp; / &nbsp; XJTLU</small>
+<h1>Xinyu Sun</h1>
+<p>I study Data Science and Big Data Technology at Xi’an Jiaotong-Liverpool University.</p>
+<p>What happens when a digit turns sideways, or a sensor moves? I’m interested in how machine learning models handle changes like these.</p>
+<a class="cta" href="#work">Explore my research ↓</a></div>
+<button id="motion">Pause waves</button></section>
+<section id="work"><small>01 &nbsp; / &nbsp; COMPUTER VISION &nbsp; · &nbsp; SUMMER 2026</small>
+<div class="split"><div><h2>Same digit,<br>different angle.</h2>
+<p>In a summer research project, I tested whether a filter that adjusts its orientation could recognise digits at angles it had never seen during training.</p>
+<p>I ran five random seeds on Rotated-MNIST. The adaptive model reached <strong>92.34%</strong> accuracy on unseen rotations, 1.44 percentage points above a fixed filter with a similar parameter count.</p>
+<details><summary>Why rotate a filter?</summary><p>Turn the seven and watch its top stroke. The fixed strip stays horizontal. The other follows the stroke. This sketch uses the angle you choose. In the experiment, the network had to estimate the direction itself.</p></details></div>
+<figure><div class="pair"></div><label for="angle">Rotate the digit <output for="angle">30°</output></label><input id="angle" type="range" min="-90" max="90" value="30"><figcaption>Illustration only · Drag or use the arrow keys.</figcaption></figure></div></section>
+<section><small>02 &nbsp; / &nbsp; MULTIMODAL SENSING &nbsp; · &nbsp; ONGOING</small>
+<div class="split"><h2>How does a<br>jaw move?</h2><div><p>Pressure tells us where force is applied. Magnetic signals help track movement. I’m exploring how to combine the two for jaw joint assessment.</p><p>One question guides my work on interpretable models. Which part of a movement most influenced the prediction?</p></div></div></section>
+<section id="paper"><small>03 &nbsp; / &nbsp; PUBLICATION &nbsp; · &nbsp; NANO ENERGY, 2026</small>
+<h2>Artificial intelligence-driven triboelectric nanogenerators for healthcare: Devices, algorithms and systems</h2>
+<p>Z. Sima, J. Wang, <strong>X. Sun</strong>, et al. &nbsp; 159, 112396</p>
+<p>I helped organise more than 300 studies for this review and compared approaches to interpreting wearable signals. I looked at how motion artefacts and overlap between training and test participants can affect reported performance.</p>
+<a class="cta" href="https://doi.org/10.1016/j.nanoen.2026.112396">View publication ↗</a></section>
+</main><footer>© 2026 Xinyu Sun <a href="#home">Back to top ↑</a></footer></body></html>
